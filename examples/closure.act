@@ -1,0 +1,4 @@
+DEF parent(x)
+    DEF child() -> x
+    RETURN child
+END

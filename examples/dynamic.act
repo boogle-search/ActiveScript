@@ -1,0 +1,3 @@
+DEF dynamic(_ FROM PRINT($)) -> NULL
+
+dynamic(123)
