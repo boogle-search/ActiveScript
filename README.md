@@ -1,4 +1,5 @@
-<img width="747" height="172" alt="flamingtext_com-15228861308" src="https://github.com/user-attachments/assets/c0f67b93-4bd7-4462-bd29-5c5971ab180b" />
+<img width="747" height="172" alt="flamingtext_com-15228861308" src="https://github.com/user-attachments/assets/0ad0ed8b-189d-4198-a2d7-35c72bdc73b1" />
+
 ActiveScript
 
 ActiveScript is a case-insensitive, BASIC-inspired scripting language written in Python using .act source files. It is built on top of myopl-plus-plus and py-myopl-code.
